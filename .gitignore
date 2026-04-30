@@ -1,0 +1,10 @@
+﻿.venv/
+__pycache__/
+*.pyc
+logs/
+.env
+config/.env
+data/*.json
+data/*.parquet
+*.mp4
+config/airflow.cfg
