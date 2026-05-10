@@ -5,7 +5,6 @@ Projeto de pipeline ETL para coleta, processamento e organizacao de dados climat
 ## Documentacao
 
 - [Documentacao do pipeline](DOCUMENTACAO_PIPELINE.md)
-- [Como subir este projeto para o GitHub do zero](docs/COMO_SUBIR_NO_GITHUB_D0.md)
 
 ## Repositorio GitHub
 
